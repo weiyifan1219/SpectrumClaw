@@ -1,0 +1,10 @@
+# Heavy binary datasets, model weights, fonts, raw voxel dump, caches, archives
+dataset/block*/
+checkpoints/*.pt
+fonts/
+results/eval_all.csv
+results/cache/
+results/shards/
+*.zip
+__pycache__/
+.pytest_cache/
